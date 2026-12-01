@@ -1,0 +1,61 @@
+/* Restaurant Manager styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #222;
+  background: #f7f7f7;
+}
+
+h1 { margin-bottom: 4px; }
+h2 { margin-top: 28px; }
+
+/* Success / error messages (toggle these classes from app.js) */
+#message { min-height: 1.2em; font-weight: bold; }
+#message.success { color: #1a7f37; }
+#message.error { color: #c62828; }
+
+/* Add form and filter bar */
+#add-form, #filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+input, select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background: #1565c0;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+button:hover { background: #0d47a1; }
+button.delete { background: #c62828; }
+button.delete:hover { background: #8e0000; }
+button.edit { background: #555; }
+
+/* Results table */
+table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  background: #fff;
+}
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+th { background: #eee; }
+tr:hover td { background: #fafafa; }
+td button { margin-right: 4px; }

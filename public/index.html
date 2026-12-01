@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Messages (success / errors) show here -->
+<p id="message"></p>
+
+<!-- CREATE -->
+<h2>Add a restaurant</h2>
+<div id="add-form">
+    <input id="name" placeholder="Name">
+    <select id="borough">
+        <option value="">Borough</option>
+        <option>Bronx</option>
+        <option>Brooklyn</option>
+        <option>Manhattan</option>
+        <option>Missing</option>
+        <option>Queens</option>
+        <option>Staten Island</option>
+    </select>
+    <input id="cuisine" placeholder="Cuisine">
+    <input id="street" placeholder="Street">
+    <input id="zipcode" placeholder="Zipcode">
+    <button id="add-btn">Add</button>
+</div>
+
+<!-- FILTER -->
+<h2>Search</h2>
+<div id="filter-bar">
+     <select id="filter-borough">
+        <option value="">All Boroughs</option>
+        <option>Bronx</option>
+        <option>Brooklyn</option>
+        <option>Manhattan</option>
+        <option>Missing</option>
+        <option>Queens</option>
+        <option>Staten Island</option>
+    </select>
+    <input id="filter-cuisine" placeholder="Cuisine">
+    <button id="search-btn">Search</button>
+</div>
+
+<!-- READ: results table -->
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Borough</th>
+            <th>Cuisine</th>
+            <th>Address</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="results"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+
+</html>
